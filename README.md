@@ -1,4 +1,4 @@
-# 👋 Bonjour, je suis Dianda Bassirou
+# 👋 Bonjour, je suis DIANDA Bassirou
 
 **Ingénieur Statisticien Économiste (ISE) · Data Science & Machine Learning**
 
